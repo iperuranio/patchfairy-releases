@@ -1,0 +1,20 @@
+{
+  "products": [
+    {
+      "id": "patch-fairy",
+      "name": "Mar's Patch Fairy",
+      "kind": "app",
+      "tagPrefix": "v",
+      "icon": "icon.png",
+      "updates": "self",
+      "platforms": {
+        "win": {
+          "asset": "^PatchFairy_.*_x64-setup\\.exe$",
+          "installer": "win-nsis-user",
+          "exeName": "PatchFairy.exe",
+          "installDir": "%LOCALAPPDATA%\\Mar's Patch Fairy"
+        }
+      }
+    }
+  ]
+}
