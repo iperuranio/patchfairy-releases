@@ -12,7 +12,7 @@
           "asset": "^PatchFairy_.*_x64-setup\\.exe$",
           "installer": "win-nsis-user",
           "exeName": "PatchFairy.exe",
-          "installDir": "%LOCALAPPDATA%\\Mar's Patch Fairy"
+          "installDir": "%LOCALAPPDATA%\\Programs\\PatchFairy"
         }
       }
     }
